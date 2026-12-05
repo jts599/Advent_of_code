@@ -13,5 +13,11 @@ def part2() -> int:
 
 
 if __name__ == "__main__":
-    print("Part 1:", part1())
-    print("Part 2:", part2())
+    try:
+        print("Part 1:", part1())
+    except NotImplementedError:
+        print("Part 1: not solved yet")
+    try:
+        print("Part 2:", part2())
+    except NotImplementedError:
+        print("Part 2: not solved yet")
