@@ -2,8 +2,7 @@
 
 from aoc import read_lines
 
-lines = read_lines("Day23-input.txt")
-
+puzzle_input = read_lines("Day23-input.txt")
 
 def part1() -> int:
     raise NotImplementedError
