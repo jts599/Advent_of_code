@@ -4,11 +4,11 @@ from aoc import read_lines
 
 puzzle_input = read_lines("Day15-input.txt")
 
-def part1() -> int:
+def part1():
     raise NotImplementedError
 
 
-def part2() -> int:
+def part2():
     raise NotImplementedError
 
 
