@@ -1,0 +1,18 @@
+"""Advent of Code - Day 22"""
+
+from aoc import read_lines
+
+lines = read_lines("Day22-input.txt")
+
+
+def part1() -> int:
+    raise NotImplementedError
+
+
+def part2() -> int:
+    raise NotImplementedError
+
+
+if __name__ == "__main__":
+    print("Part 1:", part1())
+    print("Part 2:", part2())
