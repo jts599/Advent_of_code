@@ -1,6 +1,6 @@
 # Advent of Code
 
-Workspace for jts599 + darend, living on the `dev` VM (10.0.10.35).
+2026 [Advent of Code](adventofcode.com)
 
 ## Layout
 
