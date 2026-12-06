@@ -28,9 +28,8 @@ tool, and so on — an agent should:
 Suitable notebook topics include (non-exhaustive):
 
 - Python syntax and idioms the human is unfamiliar with
-- Data structures (lists, dicts, sets, deques, heaps, …
-
-  `collections`, `itertools`, …) — what they are good at, typical operations
+- Data structures (lists, dicts, sets, deques, heaps, …) and stdlib modules
+  (`collections`, `itertools`, …) — what they are good at, typical operations
 - String/data parsing techniques (splitting, slicing, regex basics)
 - Standard-library tools (`collections`, `itertools`, `functools`, `re`, …)
 - Algorithms as *general* techniques (e.g. "how BFS works") without mapping
