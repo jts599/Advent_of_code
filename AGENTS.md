@@ -8,6 +8,12 @@ themselves. AI assistants may support that, but only within the rules below.
 1. **NEVER edit any `.py` file.** This includes `day*/Day*.py`, `aoc/*.py`, and
    any other Python source file, for any reason — not even "small fixes",
    formatting, refactors, or completing unfinished parts.
+   - Sole exception (granted by the repo owner): an agent MAY add **doc
+     comments only** — module/function docstrings and explanatory inline
+     comments — to a `.py` file whose code is already complete. The executable
+     code (statements, expressions, names, whitespace within code lines) must
+     remain byte-for-byte unchanged. All other prohibitions still apply: never
+     add or complete logic, and never provide solutions.
 2. **NEVER provide solutions** to any puzzle, in whole or in part — no code the
    human could paste in, no algorithm for the actual puzzle input, no worked
    answer. This applies in chat, in notebooks, and anywhere else.
