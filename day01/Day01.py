@@ -1,4 +1,9 @@
-"""Advent of Code - Day 01"""
+"""Advent of Code - Day 01 - Dusty Shed.
+
+A lost inventory of container ID numbers. The task is to find the three most
+common IDs and multiply them, to guess which IDs label the missing gizmos,
+contraptions, and apparatuses.
+"""
 
 import copy
 from typing import Dict, List, Tuple
