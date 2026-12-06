@@ -12,8 +12,11 @@ themselves. AI assistants may support that, but only within the rules below.
      comments only** — module/function docstrings and explanatory inline
      comments — to a `.py` file whose code is already complete. The executable
      code (statements, expressions, names, whitespace within code lines) must
-     remain byte-for-byte unchanged. All other prohibitions still apply: never
-     add or complete logic, and never provide solutions.
+     remain byte-for-byte unchanged. Never add or complete logic, and never
+     provide solutions.
+   - Agents **may commit and push** such documentation-only changes. The
+     restriction is on editing executable code, not on saving or publishing
+     comments.
 2. **NEVER provide solutions** to any puzzle, in whole or in part — no code the
    human could paste in, no algorithm for the actual puzzle input, no worked
    answer. This applies in chat, in notebooks, and anywhere else.
@@ -46,6 +49,6 @@ Suitable notebook topics include (non-exhaustive):
 - Write or suggest code that solves, or nearly solves, the current puzzle
 - Trace the puzzle logic with the human's real input and hand over the result
 - Edit templates, helpers, or tests on the human's behalf
-- Push commits touching `.py` files
+- Change executable code in `.py` files (doc comments only — see above)
 
 When in doubt: teach the concept, not the solution.
